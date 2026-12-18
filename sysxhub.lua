@@ -1,1 +1,1422 @@
-return(function(...)local f,m,O,p,Q=math,table,tonumber,setmetatable,string local B,P,n,R,K,g=f.floor,f.max,Q.unpack,m.concat,Q.char,Q.sub local d="iiihhhiiiiihssss","\136%\250\025N\201pwzg\019(A_Y&l\r\200N\181\000\181\226\r\001O\134\212\001\a\202\154;\000\000\001\000\000\001\a\000\000\000__index\006\000\000\000__call\005\000\000\000__sub\005\000\000\000__mul"local U=1 local function k()if U+3<=#d then local f,m,O,p=d:byte(U,U+3)U=U+4 return((f+m*256)+O*65536)+p*16777216 end return 0 end local function E()if U+1<=#d then local f,m=d:byte(U,U+1)U=U+2 return f+m*256 end return 0 end local function L()local f=0 for m=U,#d,1 do if d:byte(m)==0 then f=m-U break end end if f>0 then local m=d:sub(U,(U+f)-1)U=(U+f)+1 return m end return""end local V=k()local H=k()local a=k()local M=E()local b=E()local W=E()local w=k()local G=k()local T=k()local t=k()local s=k()local A=E()local J=L()local Y=L()local q=L()local S=L()local o,l,c,Z,v,j,N,i,r,I=1,1,1,16807,48271,2147483647,2147483647,2147483647,2147483647,0 local function h()c,o,l=(j*c)%r,(Z*o)%N,(v*l)%i return B((((((o+w)+l)+G)+c)+T)/s)%A end local function e(f)local m={}for p=1,#f,2 do local Q=g(f,p,p+1)if Q and#Q==2 then local f=O(Q,16)if f then m[#m+1]=K(((f-h())+A)%A)end end end return m end _G["4Ura8exaM8MaQkO"]=xhider end local f={{76;"1BA9AEAF"},{15,"ABAF44"};{50;"1AA7ABA11AA745484118ACA7ADA1"};{11,"11A748A9A5ADAF"},{37;"1312FAF944A4411BAE471FF4"},{57;"B57DCF5018A640A7AFA159"},{35,"AD89"};{9;"F1AF4C411DA9A5AFAD"},{41;"AF4545A645"};{55;"12A147FC18A819"};{39;"1DA6A8A9ADF0ADA947AF45"};{78;"18A6ADA64588"};{2;"17A1ADAFA1"};{30;"F1AF4C41154F4141A6AB"};{72,"F74A12F1181AA1AB8048851CF5"};{65,"15A9A8A2A445A64FABA118A6ADA64588"};{21,"1EA64F48AF154F4141A6AB8918ADA7A8A2"};{56;"AD85"},{48,"41A6484145A7ABA4"};{85;"FF11A7AE"};{89;"1FAB4FAE"};{29;"AEA941AC"};{38,"F8A7A5ADA7ABA4"},{53;"1A87471E1E1843A11488ACA4"},{7,"1AA6AB41"};{80;"A4AEA941A8AC"},{22;"408481F4AD434FA4F7A9A1F3"},{49,"1EA64F48AF1DAFA94AAF"},{58,"AC41414048835656A1A748A8A645A15BA8A6AE56A7AB4AA741AF561F851B8444888F43A241"},{3,"1EA64F48AF1FAB41AF45"};{84,"818713168414FFA4F31D4487"},{67,"F8A743AF"},{44;"F6F6ADAFAB"},{47;"15AD4F451FAAAAAFA841"};{52,"F1AF4C41F8A743AF"},{34,"FF1718A645ABAF45"};{16,"F1AF4C41"};{82,"48AF41A8ADA740A5A6A945A1"};{19;"45A9ABA1A6AE"},{18;"F6F6A7ABA1AF4C"},{63;"A4AF41A8A6ABABAFA841A7A6AB48"},{83,"4FAB40A9A8A2"};{1,"FAA7B922C4418350F8A845A7404150D179D83850ADB92274A75041ACB9227EA75B50FA4FA750ADD825ABA4504AD830A65011A748A8A645A150D179B922C850ABACB9233EAB5048A845A7404150AEB92272A75B"};{86,"1FABA4ADA748AC8350F8A845A7404150A64F41A1A941AFA15B5013A6A7AB5011A748A8A645A15041A650A4AF4150ABAF445048A845A74041485B"};{45,"4A888912F48849121FA3F8F0FCA4"};{51,"1DF9A7481FF54AFAF8AA87A7FA"},{24;"F8A845AFAFAB144FA7"};{13,"1FABA9A5ADAFA1"},{71,"FAAFA841A64585"},{90;"F91484A14187"},{64,"FF11A7AE85"};{46;"40A8A9ADAD"},{25;"F1AF4C4118A6ADA64588"},{42,"607678C25018A640475011A748A8A645A1501DA7ABA2"},{79,"18A6ABABAFA841"},{73,"F0A945AFAB41"};{32,"19ABA8ACA645F0A6A7AB41"};{4,"484145A7ABA4"};{81,"414815ACABFF11A6884C1680"},{61,"83"},{10,"41A6AB4FAEA5AF45"},{8;"F1AF4C41F445A94040AFA1"},{6,"F7A64F501945AF501DA6484159"},{5;"F0ADA947AF4548"},{43,"F6F6A4A8"},{20,"17AB4841A9ABA8AF"},{69;"1D89"};{12,"4519A8F511F016F9801481F9F4"};{36;"835C5FA1535783"},{60,"4F811D154A87AB841D11A887F513"};{75,"18A645AF144FA7"};{17;"A4A9AEAF"};{54;"A8A6ABA8A941"},{87;"F317ABA1AF4C15AFACA94AA7A645"},{88;"ABAF4C41"},{14,"14AF41F8AF454AA7A8AF"},{31,"F0A648A741A7A6AB"},{62,"1E884C1A84F4F9A6A8F04443AC"},{91,"AA45A6AEF51415"};{40,"44A9A741"},{59;"1711A813"};{28;"A4484FA5"},{33;"894C43AFFF15A9F713FC4C1F"};{26,"15A9A8A2A445A64FABA1F145A9AB4840A945AFABA847"};{23;"17481DA6A9A1AFA1"},{27;"1DA7A4AC41A7ABA4"},{70;"AF4AA94CA68548F7"},{68,"41A9A5ADAF"};{74,"14A641ACA9AE15A6ADA1"};{77,"18A645ABAF45F5A9A1A74F48"};{66,"41A948A2"}}for m,O in ipairs({{1;91},{1;41};{42,91}})do while O[1]<O[2]do f[O[1]],f[O[2]],O[1],O[2]=f[O[2]],f[O[1]],O[1]+1,O[2]-1 end end local function m(m)return f[m+60549]end do local m=string.sub local O=string.char local p=table.insert local Q=table.concat local B=type local P=f local n={["0"]=0;["9"]=1,["5"]=2,["8"]=3;["1"]=4,F=5,A=6,["4"]=7;C=8;["7"]=9;["3"]=10,["2"]=11,D=12,E=13;B=14;["6"]=15}for f=1,#P,1 do local R=P[f]local K=R[2]if B(K)=="string"then local f={}for Q=1,#K,2 do local B=n[m(K,Q,Q)]local P=n[m(K,Q+1,Q+1)]local R=B*16+P p(f,O(R))end R[2]=Q(f)end end end return(function(f,p,Q,B,P,n,R,g,L,a,k,d,E,O,U,H,K,b,M,V)U,L,E,O,b,H,V,a,d,k,K,M,g=0,function(f)g[f]=g[f]-1 if g[f]==0 then g[f],K[f]=nil,nil end end,function(f)local m,O=1,f[1]while O do g[O],m=g[O]-1,m+1 if 0==g[O]then g[O],K[O]=nil,nil end O=f[m]end end,function(O,Q,B,P)local z,r,N,E,k,R,Z,T,W,D,v,g,w,G,F,j,i,o,U,C,s,V,e,h,Y,X,l,t,I,A,q,J,c,S while O do if O<9752795 then if O<4656848 then if O<2019674 then if O<1162931 then if O<382496 then if O<198453 then O=2969711 else l=l+S Z=not c R=l<=o R=Z and R Z=l>=o Z=c and Z R=Z or R Z=7749110 O=R and Z R=14887631 O=O or R end else if O<747377 then S=(m(-60489))[2]O=f[S]Z=(m(-60501))[2]c=f[Z]S=O(c)O=(m(-60490))[2]f[O]=S O=151215 else o=s==t O=3387778 l=o end end else if O<1851909 then if O<1268748 then U=K[B[2]]O=1881533 k=K[B[3]]g=U==k R=g else t=(m(-60511))[2]w=R W=(m(-60486))[2]R=f[W]W=(m(-60469))[2]O=R[W]G=(m(-60511))[2]W=d()K[W]=O R=f[G]G=(m(-60526))[2]O=R[G]G=O T=O s=f[t]O=s and 8835411 or 11122628 A=s end else if O<1876043 then D=K[U]O=D and 8100800 or 10623827 R=D else O=R and 3088588 or 13121123 end end end else if O<3147705 then if O<3004809 then if O<2242346 then O=3039067 else O=true O=O and 10956310 or 13085255 end else if O<3064966 then t=nil q=L(q)G=nil T=L(T)V=L(V)Y=nil W=L(W)J=nil A=L(A)U=L(U)k=L(k)w=nil s=nil k=(m(-60470))[2]E=L(E)U=f[k]E=(m(-60479))[2]k=U(E)E=(m(-60533))[2]k=f[E]E=(m(-60506))[2]U=k[E]E=(m(-60474))[2]k=U(E)U=(m(-60476))[2]E=100 k[U]=E E=true U=(m(-60460))[2]k[U]=E U=(m(-60543))[2]w=(m(-60527))[2]V=f[w]w=(m(-60513))[2]E=V[w]w=(m(-60527))[2]k[U]=E V=f[w]w=(m(-60528))[2]E=V[w]V=(m(-60505))[2]V=E[V]w=(m(-60532))[2]V=V(E,w)U=not V O=U and 8601967 or 4892811 else G=(m(-60547))[2]R=(m(-60538))[2]O=f[R]E=(m(-60489))[2]g=K[B[4]]k=f[E]W=f[G]A=M(14977367,{})G={W(A)}w={p(G)}W=2 V=w[W]E=k(V)k=(m(-60530))[2]U=g(E,k)g={U()}R=O(p(g))U=K[B[5]]O=U and 9214902 or 9914761 g=R R=U end end else if O<3672838 then if O<3374809 then R=(m(-60492))[2]O=K[B[1]]k=(m(-60496))[2]U=f[k]k=(m(-60520))[2]g=U[k]E=200 V=0 k=255 U=g(k,E,V)O[R]=U R={}O=f[(m(-60503))[2]]else K[U]=l O=K[U]O=O and 2117960 or 8077561 end else if O<4177023 then U=1 O={}k=K[B[9]]E=k g=O k=1 O=15507398 V=k k=0 w=V<k k=U-V else Z=L(Z)r=L(r)j=L(j)v=L(v)N=L(N)O=357146 i=L(i)I=nil end end end end else if O<7830441 then if O<7121500 then if O<6916690 then if O<5788115 then E=(m(-60527))[2]U=f[E]E=(m(-60514))[2]E=U[E]O=12724246 E=E(U)else U=d()W=(m(-60547))[2]E=d()O=true k=(m(-60541))[2]g=Q K[U]=O R=f[k]k=(m(-60482))[2]O=R[k]k=d()K[k]=O O=H(10085355,{})K[E]=O V=d()O=false K[V]=O w=f[W]G=H(12423730,{V})W=w(G)R=W O=W and 12001899 or 1348178 end else if O<7051251 then O=K[B[10]]U=K[B[11]]g[O]=U O=K[B[12]]U={O(g)}O=f[(m(-60521))[2]]R={p(U)}else g=(m(-60499))[2]k=0 O=f[g]U=K[B[8]]g=O(U,k)O=4152383 end end else if O<7688947 then if O<7422134 then G=(m(-60504))[2]E=w G=W[G]G=G(W)E=nil O=7697449 W=nil else O=true O=O and 12936038 or 15247719 end else if O<7705296 then w,W=U(V,w)O=w and 7312349 or 9907454 else Z=d()v=(m(-60486))[2]K[Z]=l j=100 R=f[v]v=(m(-60469))[2]O=R[v]N=255 v=1 R=O(v,j)v=d()j=0 K[v]=R O=K[W]R=O(j,N)j=d()h=(m(-60489))[2]z=10000 K[j]=R O=K[W]N=1 i=K[v]R=O(N,i)N=d()K[N]=R R=K[W]X=0 I=2 r=1 i=R(r,I)R=1 O=i==R R=(m(-60530))[2]I=(m(-60539))[2]i=d()K[i]=O e=f[h]C=K[W]F={C(X,z)}h=e(p(F))e=(m(-60539))[2]D=h..e O=(m(-60517))[2]r=I..D O=Y[O]I=(m(-60547))[2]O=O(Y,R,r)r=d()K[r]=O R=f[I]D=a(13565247,{W;Z;T,k;U;q,i;r,v;N,j;A})I={R(D)}O={p(I)}I=O O=K[i]O=O and 1873238 or 15140290 end end end else if O<8721621 then if O<8280440 then if O<8084355 then O=true O=16591202 else F=1 C=I[F]e=O F=false h=C==F O=h and 13824129 or 8527954 D=h end else if O<8563230 then O=e R=D O=10623827 else V=(m(-60533))[2]G=(m(-60487))[2]E=f[V]V=(m(-60506))[2]U=E[V]V=(m(-60461))[2]W=(m(-60527))[2]E=U(V)U=(m(-60507))[2]V=(m(-60532))[2]E[U]=V w=f[W]U=(m(-60543))[2]W=(m(-60528))[2]V=w[W]E[U]=V W=f[G]s=0 G=(m(-60525))[2]U=(m(-60525))[2]A=.5 T=.25 w=W[G]W=(m(-60485))[2]V=w[W]E[U]=V w=(m(-60533))[2]V=f[w]w=(m(-60506))[2]U=V[w]w=(m(-60500))[2]V=U(w)w=E G=(m(-60459))[2]U=(m(-60543))[2]V[U]=w U=(m(-60542))[2]W=f[G]G=(m(-60506))[2]w=W[G]G=.5 W=w(G,A)G=(m(-60548))[2]V[U]=W A=0 U=(m(-60522))[2]W=f[G]G=(m(-60506))[2]w=W[G]G=.5 W=w(G,A,T,s)G=(m(-60548))[2]V[U]=W s=50 U=(m(-60476))[2]W=f[G]G=(m(-60506))[2]A=700 T=0 w=W[G]G=0 W=w(G,A,T,s)V[U]=W w=1 A=(m(-60487))[2]U=(m(-60515))[2]V[U]=w G=f[A]U=(m(-60483))[2]A=(m(-60483))[2]W=G[A]G=(m(-60510))[2]w=W[G]T=255 V[U]=w w=(m(-60464))[2]U=(m(-60471))[2]V[U]=w G=(m(-60496))[2]W=f[G]O=4892811 G=(m(-60520))[2]w=W[G]s=.4 G=255 U=(m(-60546))[2]A=255 W=w(G,A,T)V[U]=W t=0 w=26 U=(m(-60473))[2]V[U]=w U=(m(-60537))[2]Y=0 w=true W=(m(-60533))[2]V[U]=w w=f[W]W=(m(-60506))[2]U=w[W]W=(m(-60500))[2]w=U(W)A=(m(-60459))[2]U=(m(-60543))[2]T=.5 W=E w[U]=W G=f[A]U=(m(-60542))[2]A=(m(-60506))[2]W=G[A]A=.5 G=W(A,T)w[U]=G U=(m(-60522))[2]A=(m(-60548))[2]G=f[A]T=0 A=(m(-60506))[2]W=G[A]A=.5 G=W(A,T,s,t)J=.52 A=(m(-60548))[2]w[U]=G U=(m(-60476))[2]t=50 G=f[A]A=(m(-60506))[2]s=0 W=G[A]A=0 T=700 G=W(A,T,s,t)w[U]=G U=(m(-60515))[2]T=(m(-60487))[2]W=1 w[U]=W U=(m(-60483))[2]A=f[T]T=(m(-60483))[2]G=A[T]A=(m(-60510))[2]T=255 W=G[A]w[U]=W V=nil U=(m(-60471))[2]A=(m(-60496))[2]W=(m(-60465))[2]w[U]=W G=f[A]A=(m(-60520))[2]U=(m(-60546))[2]W=G[A]A=255 s=255 G=W(A,T,s)t=0 w[U]=G G=(m(-60533))[2]U=(m(-60473))[2]W=26 w[U]=W W=true U=(m(-60537))[2]w[U]=W W=f[G]G=(m(-60506))[2]A=E U=W[G]G=(m(-60494))[2]W=U(G)U=d()G=(m(-60543))[2]s=(m(-60459))[2]K[U]=W W=K[U]W[G]=A G=(m(-60542))[2]W=K[U]T=f[s]s=(m(-60506))[2]A=T[s]s=.5 T=A(s,t)W[G]=T W=K[U]G=(m(-60522))[2]s=(m(-60548))[2]T=f[s]s=(m(-60506))[2]A=T[s]s=.5 t=0 T=A(s,t,J,Y)W[G]=T W=K[U]G=(m(-60476))[2]s=(m(-60548))[2]E=nil T=f[s]s=(m(-60506))[2]A=T[s]t=260 J=0 s=0 Y=55 T=A(s,t,J,Y)W[G]=T W=K[U]s=(m(-60496))[2]J=51 G=(m(-60492))[2]T=f[s]s=(m(-60520))[2]A=T[s]t=221 s=255 T=A(s,t,J)J=0 W[G]=T t=(m(-60487))[2]W=K[U]G=(m(-60483))[2]s=f[t]t=(m(-60483))[2]T=s[t]s=(m(-60510))[2]A=T[s]W[G]=A W=K[U]A=(m(-60545))[2]G=(m(-60471))[2]W[G]=A G=(m(-60546))[2]W=K[U]s=(m(-60496))[2]T=f[s]s=(m(-60520))[2]t=0 A=T[s]s=0 T=A(s,t,J)W[G]=T G=(m(-60473))[2]W=K[U]A=24 w=nil W[G]=A A=(m(-60533))[2]G=f[A]A=(m(-60506))[2]W=G[A]T=K[U]s=(m(-60488))[2]A=(m(-60472))[2]t=14 G=W(A,T)T=f[s]W=(m(-60509))[2]s=(m(-60506))[2]A=T[s]s=0 T=A(s,t)G[W]=T A=K[U]T=(m(-60478))[2]W=A[T]T=b(3374009,{U})A=(m(-60544))[2]G=nil A=W[A]A=A(W,T)T=(m(-60480))[2]A=K[U]W=A[T]T=H(9539755,{U})A=(m(-60544))[2]A=W[A]A=A(W,T)T=(m(-60491))[2]A=K[U]W=A[T]A=(m(-60544))[2]T=H(14713637,{U})A=W[A]U=L(U)A=A(W,T)end end else if O<9418092 then if O<9184258 then J=(m(-60511))[2]t=f[J]J=(m(-60466))[2]s=t[J]A=s O=11122628 else O=9914761 k=K[B[6]]U=k==g R=U end else if O<9620946 then O=K[B[1]]R=(m(-60492))[2]k=(m(-60496))[2]E=221 U=f[k]V=51 k=(m(-60520))[2]g=U[k]k=255 U=g(k,E,V)O[R]=U R={}O=f[(m(-60493))[2]]else O=true O=O and 15020853 or 16591202 end end end end end else if O<13603271 then if O<11565370 then if O<10578903 then if O<10081384 then if O<9912810 then k=nil R={}O=f[(m(-60484))[2]]else g=nil O=13121123 K[B[5]]=R end else if O<10167718 then R=(m(-60499))[2]O=f[R]g=(m(-60536))[2]R=O(g)O=f[(m(-60481))[2]]R={}else O=15663901 h=1 e=I[h]D=e end end else if O<10990300 then if O<10717572 then K[U]=R O=4279685 else c=6 S=1 O=K[W]o=O(S,c)c=(m(-60490))[2]O=(m(-60490))[2]f[O]=o S=f[c]c=2 O=S>c O=O and 391584 or 10992620 end else if O<11101514 then c=(m(-60490))[2]O=f[c]c=(m(-60501))[2]f[c]=O O=151215 else R=A O=T O=A and 16360945 or 16258474 end end end else if O<12957409 then if O<12660539 then if O<12416823 then w=K[V]O=1348178 R=w else R={}O=true K[B[1]]=O O=f[(m(-60462))[2]]end else if O<12865342 then V=(m(-60508))[2]O=13917934 E=f[V]V=(m(-60519))[2]U=E[V]E=U()else g=(m(-60501))[2]R=(m(-60490))[2]O=f[R]R=f[g]g=(m(-60501))[2]f[g]=O g=(m(-60490))[2]f[g]=R g=K[B[1]]O=7643362 U=g()end end else if O<13190442 then if O<13086751 then O=f[(m(-60529))[2]]R={}else O=K[B[7]]O=O and 7111920 or 4152383 end else if O<13563409 then U=k A=255 O=K[B[1]]G=0 W=O(G,A)g[U]=W O=15507398 U=nil else E=1 V=2 U=K[B[1]]k=U(E,V)U=1 g=k==U O=g and 1881533 or 1172045 R=g end end end end else if O<15184169 then if O<14729210 then if O<13896529 then if O<13816125 then O=7643362 else F=2 C=I[F]F=K[r]h=C==F O=8527954 D=h end else if O<14498572 then E=(m(-60527))[2]U=f[E]E=(m(-60514))[2]E=U[E]E=E(U)O=E and 15949620 or 12724246 else R=(m(-60470))[2]O=f[R]g=(m(-60479))[2]R=O(g)g=(m(-60502))[2]R=(m(-60471))[2]O=K[B[1]]O[R]=g g=(m(-60508))[2]R=f[g]g=(m(-60519))[2]O=R[g]g=1.2 R=O(g)O=K[B[1]]g=(m(-60545))[2]R=(m(-60471))[2]O[R]=g R={}O=f[(m(-60531))[2]]end end else if O<15004094 then if O<14910272 then o=K[U]l=o O=o and 965640 or 3387778 else k=12825083 R=3589979 U=(m(-60518))[2]g=U^k O=R-g R=(m(-60512))[2]g=O O=R/g R={O}O=f[(m(-60477))[2]]end else if O<15126150 then O=2969711 else e=K[U]D=e O=e and 10250233 or 15663901 end end end else if O<15964520 then if O<15612702 then if O<15292890 then R={}O=f[(m(-60463))[2]]else k=k+V W=not w U=k<=E U=W and U W=k>=E W=w and W U=W or U W=13552135 O=U and W U=6943291 O=O or U end else if O<15836414 then K[U]=D F=K[N]X=1 C=F+X h=I[C]e=s+h h=256 O=e%h s=O C=K[j]h=t+C C=256 O=4279685 e=h%C t=e else V=(m(-60467))[2]E=(m(-60524))[2]U=f[E]T=(m(-60527))[2]E=f[V]s=(m(-60535))[2]A=f[T]T=(m(-60523))[2]T=A[T]T=T(A,s)A=(m(-60497))[2]G=T[A]O=7697449 A=(m(-60495))[2]W=G[A]G={E(W)}V=G[1]w=G[2]end end else if O<16289045 then if O<16084646 then k=4886797 R=14428719 U=(m(-60498))[2]g=U^k O=R-g g=O R=(m(-60458))[2]O=R/g R={O}O=f[(m(-60540))[2]]else T=(m(-60466))[2]A=f[T]R=A O=16360945 end else if O<16482451 then T=3 A=d()K[A]=R s=65 Y=a(16066781,{})O=K[W]J=(m(-60547))[2]R=O(T,s)T=d()O=0 s=O K[T]=R S=(m(-60489))[2]R=f[J]J={R(Y)}O=0 t=O R=2 O={p(J)}J=O O=J[R]Y=O R=(m(-60538))[2]O=f[R]q=K[k]o=f[S]S=o(Y)o=(m(-60530))[2]l=q(S,o)q={l()}R=O(p(q))O=357146 q=d()K[q]=R R=1 l=K[T]o=l l=1 S=l l=0 c=S<l l=R-S else O=H(13723267,{E})o={O()}O=f[(m(-60516))[2]]R={p(o)}end end end end end end end O=#P return p(R)end,function(f,m)local p=k(m)local Q=function(Q,B,P,n)return O(f,{Q,B,P,n},m,p)end return Q end,function(f,m)local p=k(m)local Q=function(Q,B)return O(f,{Q,B},m,p)end return Q end,function(f,m)local p=k(m)local Q=function(...)return O(f,{...},m,p)end return Q end,function(f,m)local p=k(m)local Q=function(Q,B,P)return O(f,{Q,B;P},m,p)end return Q end,function()U=1+U g[U]=1 return U end,function(f)for m=1,#f,1 do g[f[m]]=1+g[f[m]]end if Q then local O=Q(true)local p=P(O)p[(m(-60468))[2]],p[(m(-60534))[2]],p[(m(-60475))[2]]=f,E,function()return 468053 end return O else return B({},{[(m(-60534))[2]]=E;[(m(-60468))[2]]=f;[(m(-60475))[2]]=function()return 468053 end})end end,{},function(f,m)local p=k(m)local Q=function()return O(f,{},m,p)end return Q end,{}return(V(6640796,{}))(p(R))end)(getfenv and getfenv()or _ENV,unpack or table[(m(-60466))[2]],newproxy,setmetatable,getmetatable,select,{...})end)(...)
+--[[
+    SYSX HUB - GROW A GARDEN EDITION
+    Black Glass UI + Tabs + Floating Logo
+    Version: 1.2.0
+    Discord: https://discord.gg/4PyDa6JBa
+]]
+
+--==================================================
+-- SERVICES
+--==================================================
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+local Lighting = game:GetService("Lighting")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local TeleportService = game:GetService("TeleportService")
+local HttpService = game:GetService("HttpService")
+local RunService = game:GetService("RunService")
+
+local Player = Players.LocalPlayer
+local PlayerGui = Player:WaitForChild("PlayerGui")
+
+--==================================================
+-- CONFIGURATION
+--==================================================
+local CONFIG = {
+    Name = "SYSX HUB",
+    Version = "1.2.0",
+    Developer = "SYSX Hub",
+    Discord = "https://discord.gg/4PyDa6JBa",
+    Logo = "rbxassetid://123824937737455",
+    DashboardSize = Vector2.new(470, 540),
+    CurrencyNames = {"Money","Cash","Coins","Currency","Balance","Sheckles"},
+    Colors = {
+        Background = Color3.fromRGB(8, 8, 10),
+        Surface = Color3.fromRGB(14, 14, 17),
+        Card = Color3.fromRGB(19, 19, 23),
+        CardHover = Color3.fromRGB(25, 25, 30),
+        Border = Color3.fromRGB(48, 48, 55),
+        Text = Color3.fromRGB(245, 245, 248),
+        Muted = Color3.fromRGB(135, 135, 145),
+        Accent = Color3.fromRGB(190, 190, 200),
+        AccentOn = Color3.fromRGB(45, 125, 255),
+        Green = Color3.fromRGB(125, 215, 155),
+        Red = Color3.fromRGB(220, 100, 100),
+    }
+}
+local C = CONFIG.Colors
+
+--==================================================
+-- UTILITY
+--==================================================
+local function Create(className, properties, parent)
+    local object = Instance.new(className)
+    for property, value in pairs(properties or {}) do
+        object[property] = value
+    end
+    object.Parent = parent
+    return object
+end
+
+local function Corner(parent, radius)
+    return Create("UICorner", { CornerRadius = UDim.new(0, radius or 10) }, parent)
+end
+
+local function Stroke(parent, transparency, thickness)
+    return Create("UIStroke", {
+        Color = C.Border,
+        Transparency = transparency or 0,
+        Thickness = thickness or 1
+    }, parent)
+end
+
+local function Tween(object, duration, properties)
+    local animation = TweenService:Create(object,
+        TweenInfo.new(duration, Enum.EasingStyle.Quint, Enum.EasingDirection.Out),
+        properties)
+    animation:Play()
+    return animation
+end
+
+local function FormatNumber(value)
+    local number = tonumber(value)
+    if not number then return tostring(value) end
+    local formatted = tostring(math.floor(number))
+    local result = formatted
+    while true do
+        local replaced, count = result:gsub("^(-?%d+)(%d%d%d)", "%1,%2")
+        result = replaced
+        if count == 0 then break end
+    end
+    return result
+end
+
+local function MakeSeparator(parent)
+    return Create("Frame", {
+        Size = UDim2.new(1, 0, 0, 1),
+        BackgroundColor3 = C.Border,
+        BackgroundTransparency = 0.35,
+        BorderSizePixel = 0
+    }, parent)
+end
+
+local function Safe(fn, ...)
+    local ok, err = pcall(fn, ...)
+    if not ok then return nil, err end
+    return err
+end
+
+--==================================================
+-- GUI ROOT
+--==================================================
+local ScreenGui = Create("ScreenGui", {
+    Name = "SYSX_HUB",
+    ResetOnSpawn = false,
+    IgnoreGuiInset = true,
+    DisplayOrder = 100,
+    ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+}, PlayerGui)
+
+--==================================================
+-- LOADING SCREEN
+--==================================================
+local Loader = Create("Frame", {
+    Name = "Loader",
+    Size = UDim2.fromScale(1, 1),
+    BackgroundColor3 = C.Background,
+    BorderSizePixel = 0,
+    ZIndex = 100
+}, ScreenGui)
+
+local LoaderContent = Create("Frame", {
+    AnchorPoint = Vector2.new(0.5, 0.5),
+    Position = UDim2.fromScale(0.5, 0.5),
+    Size = UDim2.fromOffset(390, 270),
+    BackgroundTransparency = 1,
+    ZIndex = 101
+}, Loader)
+
+Create("UIListLayout", {
+    HorizontalAlignment = Enum.HorizontalAlignment.Center,
+    SortOrder = Enum.SortOrder.LayoutOrder,
+    Padding = UDim.new(0, 10)
+}, LoaderContent)
+
+local LoaderLogo = Create("ImageLabel", {
+    Size = UDim2.fromOffset(64, 64),
+    BackgroundColor3 = C.Card,
+    Image = CONFIG.Logo,
+    ScaleType = Enum.ScaleType.Fit,
+    LayoutOrder = 1,
+    ZIndex = 102
+}, LoaderContent)
+Corner(LoaderLogo, 50)
+Stroke(LoaderLogo, 0.1, 1)
+
+Create("TextLabel", {
+    Size = UDim2.new(1, 0, 0, 28),
+    BackgroundTransparency = 1,
+    Text = CONFIG.Name,
+    TextColor3 = C.Text,
+    TextSize = 22,
+    Font = Enum.Font.GothamBold,
+    LayoutOrder = 2,
+    ZIndex = 102
+}, LoaderContent)
+
+local LoaderSubtitle = Create("TextLabel", {
+    Size = UDim2.new(1, 0, 0, 22),
+    BackgroundTransparency = 1,
+    Text = "Preparing environment...",
+    TextColor3 = C.Muted,
+    TextSize = 11,
+    Font = Enum.Font.Code,
+    LayoutOrder = 3,
+    ZIndex = 102
+}, LoaderContent)
+
+local ProgressBackground = Create("Frame", {
+    Size = UDim2.new(1, -20, 0, 5),
+    BackgroundColor3 = C.Card,
+    BorderSizePixel = 0,
+    LayoutOrder = 4,
+    ZIndex = 102
+}, LoaderContent)
+Corner(ProgressBackground, 10)
+
+local ProgressBar = Create("Frame", {
+    Size = UDim2.new(0, 0, 1, 0),
+    BackgroundColor3 = C.Accent,
+    BorderSizePixel = 0,
+    ZIndex = 103
+}, ProgressBackground)
+Corner(ProgressBar, 10)
+
+local ProgressText = Create("TextLabel", {
+    Size = UDim2.new(1, -20, 0, 18),
+    BackgroundTransparency = 1,
+    Text = "0%",
+    TextColor3 = C.Muted,
+    TextSize = 10,
+    Font = Enum.Font.Code,
+    TextXAlignment = Enum.TextXAlignment.Right,
+    LayoutOrder = 5,
+    ZIndex = 102
+}, LoaderContent)
+
+local LoaderLog = Create("TextLabel", {
+    Size = UDim2.new(1, -20, 0, 20),
+    BackgroundTransparency = 1,
+    Text = "[SYSX] Initializing...",
+    TextColor3 = C.Muted,
+    TextSize = 10,
+    Font = Enum.Font.Code,
+    TextXAlignment = Enum.TextXAlignment.Left,
+    LayoutOrder = 6,
+    ZIndex = 102
+}, LoaderContent)
+
+--==================================================
+-- MAIN DASHBOARD
+--==================================================
+local Main = Create("Frame", {
+    Name = "Dashboard",
+    AnchorPoint = Vector2.new(0.5, 0.5),
+    Position = UDim2.fromScale(0.5, 0.5),
+    Size = UDim2.fromOffset(CONFIG.DashboardSize.X, CONFIG.DashboardSize.Y),
+    BackgroundColor3 = C.Background,
+    BorderSizePixel = 0,
+    Visible = false
+}, ScreenGui)
+Corner(Main, 15)
+Stroke(Main, 0.12, 1)
+
+local MainScale = Create("UIScale", { Scale = 1 }, Main)
+
+--==================================================
+-- HEADER
+--==================================================
+local Header = Create("Frame", {
+    Size = UDim2.new(1, 0, 0, 56),
+    BackgroundTransparency = 1
+}, Main)
+
+Create("TextLabel", {
+    Position = UDim2.fromOffset(20, 0),
+    Size = UDim2.new(1, -110, 1, 0),
+    BackgroundTransparency = 1,
+    Text = CONFIG.Name,
+    TextColor3 = C.Text,
+    TextSize = 15,
+    Font = Enum.Font.GothamBold,
+    TextXAlignment = Enum.TextXAlignment.Left
+}, Header)
+
+Create("TextLabel", {
+    Position = UDim2.fromOffset(20, 31),
+    Size = UDim2.new(1, -110, 0, 15),
+    BackgroundTransparency = 1,
+    Text = "VERSION " .. CONFIG.Version,
+    TextColor3 = C.Muted,
+    TextSize = 9,
+    Font = Enum.Font.Gotham
+}, Header)
+
+local MinimizeButton = Create("TextButton", {
+    Position = UDim2.new(1, -76, 0, 15),
+    Size = UDim2.fromOffset(27, 27),
+    BackgroundColor3 = C.Card,
+    Text = "−",
+    TextColor3 = C.Text,
+    TextSize = 18,
+    Font = Enum.Font.Gotham,
+    AutoButtonColor = false
+}, Header)
+Corner(MinimizeButton, 8)
+
+local CloseButton = Create("TextButton", {
+    Position = UDim2.new(1, -40, 0, 15),
+    Size = UDim2.fromOffset(27, 27),
+    BackgroundColor3 = C.Card,
+    Text = "×",
+    TextColor3 = C.Text,
+    TextSize = 17,
+    Font = Enum.Font.Gotham,
+    AutoButtonColor = false
+}, Header)
+Corner(CloseButton, 8)
+
+MakeSeparator(Main).Position = UDim2.fromOffset(0, 56)
+
+--==================================================
+-- TAB BAR
+--==================================================
+local TabBar = Create("Frame", {
+    Position = UDim2.fromOffset(0, 57),
+    Size = UDim2.new(1, 0, 0, 34),
+    BackgroundColor3 = C.Surface,
+    BorderSizePixel = 0
+}, Main)
+
+local TabBarScroll = Create("ScrollingFrame", {
+    Size = UDim2.new(1, 0, 1, 0),
+    BackgroundTransparency = 1,
+    BorderSizePixel = 0,
+    ScrollBarThickness = 0,
+    ScrollingDirection = Enum.ScrollingDirection.X,
+    CanvasSize = UDim2.new(0, 0, 0, 0),
+    AutomaticCanvasSize = Enum.AutomaticSize.X
+}, TabBar)
+
+Create("UIListLayout", {
+    FillDirection = Enum.FillDirection.Horizontal,
+    Padding = UDim.new(0, 4),
+    SortOrder = Enum.SortOrder.LayoutOrder,
+    VerticalAlignment = Enum.VerticalAlignment.Center
+}, TabBarScroll)
+
+Create("UIPadding", {
+    PaddingLeft = UDim.new(0, 8),
+    PaddingRight = UDim.new(0, 8),
+    PaddingTop = UDim.new(0, 4),
+    PaddingBottom = UDim.new(0, 4)
+}, TabBarScroll)
+
+--==================================================
+-- SCROLL CONTENT
+--==================================================
+local Content = Create("ScrollingFrame", {
+    Position = UDim2.fromOffset(0, 91),
+    Size = UDim2.new(1, 0, 1, -91),
+    BackgroundTransparency = 1,
+    BorderSizePixel = 0,
+    ScrollBarThickness = 3,
+    ScrollBarImageColor3 = C.Border,
+    AutomaticCanvasSize = Enum.AutomaticSize.Y,
+    CanvasSize = UDim2.new(0, 0, 0, 0)
+}, Main)
+
+Create("UIPadding", {
+    PaddingLeft = UDim.new(0, 20),
+    PaddingRight = UDim.new(0, 20),
+    PaddingTop = UDim.new(0, 14),
+    PaddingBottom = UDim.new(0, 20)
+}, Content)
+
+local ContentLayout = Create("UIListLayout", {
+    Padding = UDim.new(0, 10),
+    SortOrder = Enum.SortOrder.LayoutOrder
+}, Content)
+
+--==================================================
+-- RUNTIME STATE
+--==================================================
+local State = {
+    lightweight = false,
+    hideOtherGardens = false,
+    hideMutations = false,
+    hideParticles = false,
+    bossWhitelist = true,
+
+    autoCollect = false,
+    autoPlant = false,
+    autoWater = false,
+    autoTrowel = false,
+    autoSprinkler = false,
+    autoShovel = false,
+
+    autoAscend = false,
+    autoCook = false,
+    autoCraft = false,
+    autoOpenPack = false,
+    autoCoinShop = false,
+
+    autoPickPlace = false,
+    autoCleansing = false,
+    autoBoost = false,
+
+    autoHatch = false,
+    autoSellEggs = false,
+
+    autoGrowth = false,
+    autoBuyShop = false,
+    autoBuyMerchant = false,
+    autoBuyCosmetics = false,
+}
+
+local function SetStatus(text)
+    -- handled by info page refresh
+    for _, child in ipairs(Content:GetChildren()) do
+        if child.Name == "StatusBar" then
+            child.Text = "» " .. tostring(text)
+        end
+    end
+end
+
+--==================================================
+-- REMOTE SCANNER
+--==================================================
+local RemoteCache = {}
+local function ScanRemotes()
+    RemoteCache = {}
+    for _, r in ipairs(ReplicatedStorage:GetDescendants()) do
+        if r:IsA("RemoteEvent") or r:IsA("RemoteFunction") then
+            local n = r.Name:lower()
+            RemoteCache[n] = RemoteCache[n] or {}
+            table.insert(RemoteCache[n], r)
+        end
+    end
+end
+ScanRemotes()
+
+local function FindRemotes(pattern)
+    local list = {}
+    for name, arr in pairs(RemoteCache) do
+        if name:find(pattern, 1, true) then
+            for _, r in ipairs(arr) do table.insert(list, r) end
+        end
+    end
+    return list
+end
+
+local function FirePattern(pattern, ...)
+    local hit = 0
+    for _, r in ipairs(FindRemotes(pattern)) do
+        Safe(function()
+            if r:IsA("RemoteEvent") then
+                r:FireServer(...)
+            else
+                r:InvokeServer(...)
+            end
+        end)
+        hit = hit + 1
+    end
+    return hit
+end
+
+--==================================================
+-- CORE FUNCTIONS
+--==================================================
+local Core = {}
+
+function Core.autoCollect()
+    State.autoCollect = not State.autoCollect
+    SetStatus("Auto Collect: " .. tostring(State.autoCollect))
+    if State.autoCollect then
+        task.spawn(function()
+            while State.autoCollect do
+                for _, v in ipairs(Workspace:GetDescendants()) do
+                    if v:IsA("ProximityPrompt") then
+                        Safe(function()
+                            v:InputHoldBegin()
+                            task.wait(0.05)
+                            v:InputHoldEnd()
+                        end)
+                    end
+                end
+                task.wait(0.5)
+            end
+        end)
+    end
+end
+
+function Core.autoPlant()
+    State.autoPlant = not State.autoPlant
+    SetStatus("Auto Plants: " .. tostring(State.autoPlant))
+    if State.autoPlant then
+        task.spawn(function()
+            while State.autoPlant do
+                FirePattern("plant", "all")
+                task.wait(0.8)
+            end
+        end)
+    end
+end
+
+function Core.autoWater()
+    State.autoWater = not State.autoWater
+    SetStatus("Auto Water: " .. tostring(State.autoWater))
+    if State.autoWater then
+        task.spawn(function()
+            while State.autoWater do
+                FirePattern("water", "all")
+                task.wait(0.7)
+            end
+        end)
+    end
+end
+
+function Core.autoTrowel()
+    State.autoTrowel = not State.autoTrowel
+    SetStatus("Auto Trowel: " .. tostring(State.autoTrowel))
+    if State.autoTrowel then
+        task.spawn(function()
+            while State.autoTrowel do
+                FirePattern("trowel", "all")
+                task.wait(0.7)
+            end
+        end)
+    end
+end
+
+function Core.autoSprinkler()
+    State.autoSprinkler = not State.autoSprinkler
+    SetStatus("Auto Sprinkler: " .. tostring(State.autoSprinkler))
+    if State.autoSprinkler then
+        task.spawn(function()
+            while State.autoSprinkler do
+                FirePattern("sprinkler", "all")
+                task.wait(0.8)
+            end
+        end)
+    end
+end
+
+function Core.autoShovel()
+    State.autoShovel = not State.autoShovel
+    SetStatus("Auto Shovel: " .. tostring(State.autoShovel))
+    if State.autoShovel then
+        task.spawn(function()
+            while State.autoShovel do
+                FirePattern("shovel", "all")
+                task.wait(0.8)
+            end
+        end)
+    end
+end
+
+function Core.autoAscend()
+    State.autoAscend = not State.autoAscend
+    SetStatus("Auto Ascend: " .. tostring(State.autoAscend))
+    if State.autoAscend then
+        task.spawn(function()
+            while State.autoAscend do
+                FirePattern("ascend")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoCook()
+    State.autoCook = not State.autoCook
+    SetStatus("Auto Cook: " .. tostring(State.autoCook))
+    if State.autoCook then
+        task.spawn(function()
+            while State.autoCook do
+                FirePattern("cook")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoCraft()
+    State.autoCraft = not State.autoCraft
+    SetStatus("Auto Craft: " .. tostring(State.autoCraft))
+    if State.autoCraft then
+        task.spawn(function()
+            while State.autoCraft do
+                FirePattern("craft")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoOpenPack()
+    State.autoOpenPack = not State.autoOpenPack
+    SetStatus("Auto Open Pack: " .. tostring(State.autoOpenPack))
+    if State.autoOpenPack then
+        task.spawn(function()
+            while State.autoOpenPack do
+                FirePattern("openpack")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoCoinShop()
+    State.autoCoinShop = not State.autoCoinShop
+    SetStatus("Garden Coin Shop: " .. tostring(State.autoCoinShop))
+    if State.autoCoinShop then
+        task.spawn(function()
+            while State.autoCoinShop do
+                FirePattern("coinshop")
+                task.wait(1.5)
+            end
+        end)
+    end
+end
+
+function Core.autoPickPlace()
+    State.autoPickPlace = not State.autoPickPlace
+    SetStatus("Auto Pick & Place: " .. tostring(State.autoPickPlace))
+    if State.autoPickPlace then
+        task.spawn(function()
+            while State.autoPickPlace do
+                FirePattern("pick")
+                FirePattern("place")
+                task.wait(0.5)
+            end
+        end)
+    end
+end
+
+function Core.autoCleansing()
+    State.autoCleansing = not State.autoCleansing
+    SetStatus("Auto Cleansing: " .. tostring(State.autoCleansing))
+    if State.autoCleansing then
+        task.spawn(function()
+            while State.autoCleansing do
+                FirePattern("clean")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoBoost()
+    State.autoBoost = not State.autoBoost
+    SetStatus("Auto Boost Pet: " .. tostring(State.autoBoost))
+    if State.autoBoost then
+        task.spawn(function()
+            while State.autoBoost do
+                FirePattern("boost")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoHatch()
+    State.autoHatch = not State.autoHatch
+    SetStatus("Auto Hatch: " .. tostring(State.autoHatch))
+    if State.autoHatch then
+        task.spawn(function()
+            while State.autoHatch do
+                FirePattern("hatch")
+                FirePattern("egg")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoSellEggs()
+    State.autoSellEggs = not State.autoSellEggs
+    SetStatus("Auto Sell Eggs: " .. tostring(State.autoSellEggs))
+    if State.autoSellEggs then
+        task.spawn(function()
+            while State.autoSellEggs do
+                FirePattern("sellegg")
+                FirePattern("sell")
+                task.wait(1)
+            end
+        end)
+    end
+end
+
+function Core.autoGrowth()
+    State.autoGrowth = not State.autoGrowth
+    SetStatus("Auto Growth: " .. tostring(State.autoGrowth))
+    if State.autoGrowth then
+        task.spawn(function()
+            while State.autoGrowth do
+                FirePattern("elephant")
+                FirePattern("mutation")
+                FirePattern("level")
+                task.wait(1.2)
+            end
+        end)
+    end
+end
+
+function Core.autoBuyShop()
+    State.autoBuyShop = not State.autoBuyShop
+    SetStatus("Auto Buy Shop: " .. tostring(State.autoBuyShop))
+    if State.autoBuyShop then
+        task.spawn(function()
+            while State.autoBuyShop do
+                FirePattern("buy", "all")
+                task.wait(1.5)
+            end
+        end)
+    end
+end
+
+function Core.autoBuyMerchant()
+    State.autoBuyMerchant = not State.autoBuyMerchant
+    SetStatus("Auto Buy Merchant: " .. tostring(State.autoBuyMerchant))
+    if State.autoBuyMerchant then
+        task.spawn(function()
+            while State.autoBuyMerchant do
+                FirePattern("merchant", "all")
+                FirePattern("traveling")
+                task.wait(2)
+            end
+        end)
+    end
+end
+
+function Core.autoBuyCosmetics()
+    State.autoBuyCosmetics = not State.autoBuyCosmetics
+    SetStatus("Auto Buy Cosmetics: " .. tostring(State.autoBuyCosmetics))
+    if State.autoBuyCosmetics then
+        task.spawn(function()
+            while State.autoBuyCosmetics do
+                FirePattern("cosmetic", "all")
+                FirePattern("crate")
+                FirePattern("fence")
+                task.wait(2)
+            end
+        end)
+    end
+end
+
+--==================================================
+-- LIGHTWEIGHT VISUALS
+--==================================================
+local BOSS_KEYWORDS = {
+    "wasp","king","boss","anubis","chimera","cerberus",
+    "behemoth","dragon","giant","titan","reaper",
+}
+
+local function IsBoss(obj)
+    if not State.bossWhitelist then return false end
+    local name = obj.Name:lower()
+    local parentName = obj.Parent and obj.Parent.Name:lower() or ""
+    for _, k in ipairs(BOSS_KEYWORDS) do
+        if name:find(k, 1, true) or parentName:find(k, 1, true) then
+            return true
+        end
+    end
+    return false
+end
+
+local function GetMyPlot()
+    local plots = Workspace:FindFirstChild("Plots")
+    if not plots then return nil end
+    for _, plot in ipairs(plots:GetChildren()) do
+        local owner = plot:FindFirstChild("Owner")
+        if owner and owner.Value == Player then
+            return plot
+        end
+    end
+    return nil
+end
+
+local function CleanGarden()
+    if not State.hideOtherGardens then return end
+    local plots = Workspace:FindFirstChild("Plots")
+    if not plots then return end
+    local myPlot = GetMyPlot()
+    for _, plot in ipairs(plots:GetChildren()) do
+        if plot ~= myPlot then
+            for _, d in ipairs(plot:GetDescendants()) do
+                if not IsBoss(d) then
+                    Safe(function()
+                        if d:IsA("BasePart") then
+                            d.Transparency = 1
+                            d.CanCollide = false
+                            d.CanQuery = false
+                            d.CanTouch = false
+                            d.CastShadow = false
+                        elseif d:IsA("ParticleEmitter") or d:IsA("Beam")
+                            or d:IsA("Trail") or d:IsA("Smoke")
+                            or d:IsA("Fire") or d:IsA("Sparkles") then
+                            d.Enabled = false
+                        elseif d:IsA("BillboardGui") or d:IsA("SurfaceGui") then
+                            d.Enabled = false
+                        end
+                    end)
+                end
+            end
+        end
+    end
+end
+
+local function CleanMutationVisuals()
+    if not State.hideMutations then return end
+    for _, d in ipairs(Workspace:GetDescendants()) do
+        if not IsBoss(d) then
+            Safe(function()
+                if d:IsA("ParticleEmitter") or d:IsA("Beam")
+                    or d:IsA("Trail") or d:IsA("Sparkles") then
+                    d.Enabled = false
+                elseif d:IsA("BillboardGui") then
+                    local n = d.Name:lower()
+                    if n:find("mut") or n:find("kg") or n:find("weight") or n:find("price") then
+                        d.Enabled = false
+                    end
+                end
+            end)
+        end
+    end
+end
+
+local function ApplyLighting()
+    if not State.lightweight then return end
+    Safe(function()
+        Lighting.GlobalShadows = false
+        Lighting.FogEnd = 100000
+        Lighting.Brightness = 2
+        Lighting.EnvironmentDiffuseScale = 0
+        Lighting.EnvironmentSpecularScale = 0
+        Lighting.ShadowSoftness = 0
+    end)
+    for _, d in ipairs(Lighting:GetChildren()) do
+        Safe(function()
+            if d:IsA("BloomEffect") or d:IsA("BlurEffect")
+                or d:IsA("SunRaysEffect") or d:IsA("DepthOfFieldEffect")
+                or d:IsA("ColorCorrectionEffect") or d:IsA("Atmosphere") then
+                d.Enabled = false
+            end
+        end)
+    end
+end
+
+local function ScanVisuals()
+    if State.lightweight then ApplyLighting() end
+    if State.hideOtherGardens then CleanGarden() end
+    if State.hideMutations then CleanMutationVisuals() end
+    if State.hideParticles then
+        for _, d in ipairs(Workspace:GetDescendants()) do
+            if d:IsA("ParticleEmitter") or d:IsA("Beam")
+                or d:IsA("Trail") or d:IsA("Smoke")
+                or d:IsA("Fire") or d:IsA("Sparkles") then
+                if not IsBoss(d) then
+                    Safe(function() d.Enabled = false end)
+                end
+            end
+        end
+    end
+end
+
+--==================================================
+-- UI BUILDER HELPERS
+--==================================================
+local function ClearContent()
+    for _, v in ipairs(Content:GetChildren()) do
+        if v:IsA("GuiObject") then v:Destroy() end
+    end
+end
+
+local function AddHeader(text, order)
+    local h = Create("TextLabel", {
+        Size = UDim2.new(1, 0, 0, 22),
+        BackgroundTransparency = 1,
+        Text = text,
+        TextColor3 = C.Text,
+        TextSize = 12,
+        Font = Enum.Font.GothamBold,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        LayoutOrder = order
+    }, Content)
+    return h
+end
+
+local function AddCard(order, height)
+    local card = Create("Frame", {
+        Size = UDim2.new(1, 0, 0, height),
+        BackgroundColor3 = C.Card,
+        BorderSizePixel = 0,
+        LayoutOrder = order
+    }, Content)
+    Corner(card, 10)
+    Stroke(card, 0.5, 1)
+    return card
+end
+
+local function AddRow(parent, label, value, order)
+    local row = Create("Frame", {
+        Size = UDim2.new(1, 0, 0, 32),
+        BackgroundTransparency = 1,
+        LayoutOrder = order or 1
+    }, parent)
+    Create("TextLabel", {
+        Size = UDim2.new(0.45, 0, 1, 0),
+        BackgroundTransparency = 1,
+        Text = label,
+        TextColor3 = C.Muted,
+        TextSize = 11,
+        Font = Enum.Font.Gotham,
+        TextXAlignment = Enum.TextXAlignment.Left
+    }, row)
+    local val = Create("TextLabel", {
+        Position = UDim2.new(0.45, 0, 0, 0),
+        Size = UDim2.new(0.55, 0, 1, 0),
+        BackgroundTransparency = 1,
+        Text = value,
+        TextColor3 = C.Text,
+        TextSize = 11,
+        Font = Enum.Font.GothamMedium,
+        TextXAlignment = Enum.TextXAlignment.Right,
+        TextTruncate = Enum.TextTruncate.AtEnd
+    }, row)
+    return val
+end
+
+local function AddActionButton(text, callback, order, height)
+    local btn = Create("TextButton", {
+        Size = UDim2.new(1, 0, 0, height or 38),
+        BackgroundColor3 = C.Card,
+        BorderSizePixel = 0,
+        Text = "  " .. text,
+        TextColor3 = C.Text,
+        TextSize = 12,
+        Font = Enum.Font.Gotham,
+        TextXAlignment = Enum.TextXAlignment.Left,
+        AutoButtonColor = false,
+        LayoutOrder = order
+    }, Content)
+    Corner(btn, 9)
+    Stroke(btn, 0.55, 1)
+
+    btn.MouseEnter:Connect(function()
+        Tween(btn, 0.12, { BackgroundColor3 = C.CardHover })
+    end)
+    btn.MouseLeave:Connect(function()
+        Tween(btn, 0.12, { BackgroundColor3 = C.Card })
+    end)
+
+    btn.MouseButton1Click:Connect(function()
+        Safe(callback)
+    end)
+    return btn
+end
+
+local function AddToggle(text, getter, setter, order)
+    local card = Create("Frame", {
+        Size = UDim2.new(1, 0, 0, 40),
+        BackgroundColor3 = C.Card,
+        BorderSizePixel = 0,
+        LayoutOrder = order
+    }, Content)
+    Corner(card, 9)
+    Stroke(card, 0.55, 1)
+
+    Create("TextLabel", {
+        Position = UDim2.fromOffset(12, 0),
+        Size = UDim2.new(1, -80, 1, 0),
+        BackgroundTransparency = 1,
+        Text = text,
+        TextColor3 = C.Text,
+        TextSize = 12,
+        Font = Enum.Font.Gotham,
+        TextXAlignment = Enum.TextXAlignment.Left
+    }, card)
+
+    local sw = Create("TextButton", {
+        AnchorPoint = Vector2.new(1, 0.5),
+        Position = UDim2.new(1, -12, 0.5, 0),
+        Size = UDim2.fromOffset(42, 22),
+        BackgroundColor3 = C.CardHover,
+        Text = "",
+        BorderSizePixel = 0,
+        AutoButtonColor = false
+    }, card)
+    Corner(sw, 12)
+
+    local knob = Create("Frame", {
+        Size = UDim2.fromOffset(16, 16),
+        Position = UDim2.fromOffset(3, 3),
+        BackgroundColor3 = Color3.fromRGB(230, 230, 230),
+        BorderSizePixel = 0
+    }, sw)
+    Corner(knob, 9)
+
+    local function refresh()
+        local on = getter()
+        sw.BackgroundColor3 = on and C.AccentOn or C.CardHover
+        Tween(knob, 0.12, {
+            Position = on and UDim2.new(1, -19, 0, 3) or UDim2.fromOffset(3, 3)
+        })
+    end
+
+    sw.MouseButton1Click:Connect(function()
+        setter(not getter())
+        refresh()
+    end)
+    refresh()
+    return card
+end
+
+local function AddStatusBar(order)
+    local bar = Create("Frame", {
+        Name = "StatusBar",
+        Size = UDim2.new(1, 0, 0, 26),
+        BackgroundTransparency = 1,
+        LayoutOrder = order
+    }, Content)
+    local label = Create("TextLabel", {
+        Size = UDim2.new(1, 0, 1, 0),
+        BackgroundTransparency = 1,
+        Text = "» Ready.",
+        TextColor3 = C.Muted,
+        TextSize = 10,
+        Font = Enum.Font.Code,
+        TextXAlignment = Enum.TextXAlignment.Left
+    }, bar)
+    return bar
+end
+
+--==================================================
+-- PAGES
+--==================================================
+local Pages = {}
+
+Pages["Info"] = function()
+    AddHeader("SYSX HUB Information", 1)
+    local info = AddCard(2, 108)
+    Create("UIListLayout", {
+        Padding = UDim.new(0, 0),
+        SortOrder = Enum.SortOrder.LayoutOrder
+    }, info)
+    Create("UIPadding", {
+        PaddingLeft = UDim.new(0, 14),
+        PaddingRight = UDim.new(0, 14),
+        PaddingTop = UDim.new(0, 4),
+        PaddingBottom = UDim.new(0, 4)
+    }, info)
+
+    AddRow(info, "Developer", CONFIG.Developer, 1)
+    AddRow(info, "Version", CONFIG.Version, 2)
+    AddRow(info, "Discord", CONFIG.Discord, 3)
+
+    AddHeader("Player Information", 3)
+    local playerInfo = AddCard(4, 52)
+    Create("UIListLayout", {
+        Padding = UDim.new(0, 0),
+        SortOrder = Enum.SortOrder.LayoutOrder
+    }, playerInfo)
+    Create("UIPadding", {
+        PaddingLeft = UDim.new(0, 14),
+        PaddingRight = UDim.new(0, 14),
+        PaddingTop = UDim.new(0, 4),
+        PaddingBottom = UDim.new(0, 4)
+    }, playerInfo)
+    AddRow(playerInfo, "Username", Player.Name, 1)
+    AddRow(playerInfo, "Balance", "Detecting...", 2)
+
+    AddActionButton("Copy Discord Link", function()
+        if setclipboard then
+            setclipboard(CONFIG.Discord)
+            SetStatus("Discord copied.")
+        end
+    end, 5)
+
+    AddActionButton("Copy Job ID", function()
+        if setclipboard then
+            setclipboard(game.JobId)
+            SetStatus("Job ID copied.")
+        end
+    end, 6)
+
+    AddStatusBar(7)
+end
+
+Pages["Farm"] = function()
+    local order = 1
+    AddHeader("Farm Controls", order); order = order + 1
+    AddToggle("Auto Collect", function() return State.autoCollect end, Core.autoCollect, order); order = order + 1
+    AddToggle("Auto Plants", function() return State.autoPlant end, Core.autoPlant, order); order = order + 1
+    AddToggle("Auto Water", function() return State.autoWater end, Core.autoWater, order); order = order + 1
+    AddToggle("Auto Trowel", function() return State.autoTrowel end, Core.autoTrowel, order); order = order + 1
+    AddToggle("Auto Sprinkler", function() return State.autoSprinkler end, Core.autoSprinkler, order); order = order + 1
+    AddToggle("Auto Shovel", function() return State.autoShovel end, Core.autoShovel, order); order = order + 1
+
+    AddHeader("Automation", order); order = order + 1
+    AddToggle("Auto Ascend", function() return State.autoAscend end, Core.autoAscend, order); order = order + 1
+    AddToggle("Auto Cook", function() return State.autoCook end, Core.autoCook, order); order = order + 1
+    AddToggle("Auto Craft", function() return State.autoCraft end, Core.autoCraft, order); order = order + 1
+    AddToggle("Auto Open Pack", function() return State.autoOpenPack end, Core.autoOpenPack, order); order = order + 1
+    AddToggle("Garden Coin Shop", function() return State.autoCoinShop end, Core.autoCoinShop, order); order = order + 1
+
+    AddStatusBar(order)
+end
+
+Pages["Pet"] = function()
+    local order = 1
+    AddHeader("Pet Controls", order); order = order + 1
+    AddToggle("Auto Pick & Place", function() return State.autoPickPlace end, Core.autoPickPlace, order); order = order + 1
+    AddToggle("Auto Cleansing Pet", function() return State.autoCleansing end, Core.autoCleansing, order); order = order + 1
+    AddToggle("Auto Boost Pet", function() return State.autoBoost end, Core.autoBoost, order); order = order + 1
+
+    AddHeader("Hatch", order); order = order + 1
+    AddToggle("Auto Hatch", function() return State.autoHatch end, Core.autoHatch, order); order = order + 1
+    AddToggle("Auto Sell Eggs", function() return State.autoSellEggs end, Core.autoSellEggs, order); order = order + 1
+
+    AddStatusBar(order)
+end
+
+Pages["Growth"] = function()
+    local order = 1
+    AddHeader("Auto Growth", order); order = order + 1
+    AddToggle("Auto Growth", function() return State.autoGrowth end, Core.autoGrowth, order); order = order + 1
+
+    AddActionButton("Step 1: Elephant", function()
+        FirePattern("elephant")
+        SetStatus("Elephant fired.")
+    end, order); order = order + 1
+
+    AddActionButton("Step 2: Mutation", function()
+        FirePattern("mutation")
+        SetStatus("Mutation fired.")
+    end, order); order = order + 1
+
+    AddActionButton("Step 3: Leveling", function()
+        FirePattern("level")
+        SetStatus("Leveling fired.")
+    end, order); order = order + 1
+
+    AddStatusBar(order)
+end
+
+Pages["Event"] = function()
+    local order = 1
+    AddHeader("Event Shop", order); order = order + 1
+    AddToggle("Auto Buy Shop", function() return State.autoBuyShop end, Core.autoBuyShop, order); order = order + 1
+    AddToggle("Auto Buy Traveling Merchant", function() return State.autoBuyMerchant end, Core.autoBuyMerchant, order); order = order + 1
+    AddToggle("Auto Buy Cosmetics", function() return State.autoBuyCosmetics end, Core.autoBuyCosmetics, order); order = order + 1
+
+    AddActionButton("Copy Discord Link", function()
+        if setclipboard then
+            setclipboard(CONFIG.Discord)
+            SetStatus("Discord copied.")
+        end
+    end, order); order = order + 1
+
+    AddStatusBar(order)
+end
+
+Pages["Inventory"] = function()
+    local order = 1
+    AddHeader("Inventory", order); order = order + 1
+    AddActionButton("Refresh Remote Cache", function()
+        ScanRemotes()
+        SetStatus("Remote cache refreshed.")
+    end, order); order = order + 1
+    AddActionButton("Auto Sell All", function()
+        FirePattern("sell", "all")
+        SetStatus("Sell all fired.")
+    end, order); order = order + 1
+    AddStatusBar(order)
+end
+
+Pages["Misc"] = function()
+    local order = 1
+    AddHeader("Visual", order); order = order + 1
+    AddToggle("Lightweight Mode", function() return State.lightweight end, function(v) State.lightweight = v; SetStatus("Lightweight: " .. tostring(v)) end, order); order = order + 1
+    AddToggle("Hide Other Gardens", function() return State.hideOtherGardens end, function(v) State.hideOtherGardens = v; SetStatus("Hide Gardens: " .. tostring(v)) end, order); order = order + 1
+    AddToggle("Hide Mutations", function() return State.hideMutations end, function(v) State.hideMutations = v; SetStatus("Hide Mutations: " .. tostring(v)) end, order); order = order + 1
+    AddToggle("Hide Particles", function() return State.hideParticles end, function(v) State.hideParticles = v; SetStatus("Hide Particles: " .. tostring(v)) end, order); order = order + 1
+    AddToggle("Boss Whitelist", function() return State.bossWhitelist end, function(v) State.bossWhitelist = v; SetStatus("Boss Whitelist: " .. tostring(v)) end, order); order = order + 1
+
+    AddHeader("Server", order); order = order + 1
+    AddActionButton("Rejoin", function()
+        TeleportService:Teleport(game.PlaceId, Player)
+    end, order); order = order + 1
+
+    AddActionButton("Server Hop", function()
+        local ok, body = pcall(function()
+            return HttpService:JSONDecode(game:HttpGet(
+                "https://games.roblox.com/v1/games/" .. game.PlaceId .. "/servers/Public?limit=100"
+            ))
+        end)
+        if ok and body and body.data then
+            for _, s in ipairs(body.data) do
+                if s.id ~= game.JobId then
+                    TeleportService:TeleportToPlaceInstance(game.PlaceId, s.id, Player)
+                    return
+                end
+            end
+            SetStatus("No other server.")
+        else
+            SetStatus("Server hop failed.")
+        end
+    end, order); order = order + 1
+
+    AddActionButton("Copy Job ID", function()
+        if setclipboard then
+            setclipboard(game.JobId)
+            SetStatus("Job ID copied.")
+        end
+    end, order); order = order + 1
+
+    AddStatusBar(order)
+end
+
+--==================================================
+-- TAB SYSTEM
+--==================================================
+local TabOrder = {"Info","Farm","Pet","Growth","Event","Inventory","Misc"}
+local TabButtons = {}
+
+local function RenderPage(name)
+    ClearContent()
+    local page = Pages[name]
+    if page then Safe(page) end
+    for n, b in pairs(TabButtons) do
+        local active = (n == name)
+        b.BackgroundColor3 = active and C.AccentOn or C.Surface
+        b.TextColor3 = active and C.Text or C.Muted
+    end
+end
+
+for i, name in ipairs(TabOrder) do
+    local btn = Create("TextButton", {
+        Size = UDim2.fromOffset(96, 26),
+        BackgroundColor3 = C.Surface,
+        BorderSizePixel = 0,
+        Text = name,
+        TextColor3 = C.Muted,
+        TextSize = 11,
+        Font = Enum.Font.GothamMedium,
+        AutoButtonColor = false,
+        LayoutOrder = i
+    }, TabBarScroll)
+    Corner(btn, 7)
+    Stroke(btn, 0.7, 1)
+
+    btn.MouseButton1Click:Connect(function()
+        RenderPage(name)
+    end)
+    TabButtons[name] = btn
+end
+
+--==================================================
+-- RESPONSIVE SIZE
+--==================================================
+local Camera = workspace.CurrentCamera
+local function UpdateScale()
+    Camera = workspace.CurrentCamera
+    if not Camera then return end
+    local viewport = Camera.ViewportSize
+    local widthScale = (viewport.X - 24) / CONFIG.DashboardSize.X
+    local heightScale = (viewport.Y - 32) / CONFIG.DashboardSize.Y
+    MainScale.Scale = math.clamp(math.min(widthScale, heightScale, 1), 0.65, 1)
+end
+UpdateScale()
+if Camera then
+    Camera:GetPropertyChangedSignal("ViewportSize"):Connect(UpdateScale)
+end
+
+--==================================================
+-- DRAG SYSTEM
+--==================================================
+local function MakeDraggable(object, dragArea)
+    local dragging = false
+    local startPointer
+    local startPosition
+
+    dragArea.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1
+            or input.UserInputType == Enum.UserInputType.Touch then
+            dragging = true
+            startPointer = input.Position
+            startPosition = object.Position
+
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End then
+                    dragging = false
+                end
+            end)
+        end
+    end)
+
+    UserInputService.InputChanged:Connect(function(input)
+        if not dragging then return end
+        if input.UserInputType == Enum.UserInputType.MouseMovement
+            or input.UserInputType == Enum.UserInputType.Touch then
+            local delta = input.Position - startPointer
+            object.Position = UDim2.new(
+                startPosition.X.Scale,
+                startPosition.X.Offset + delta.X,
+                startPosition.Y.Scale,
+                startPosition.Y.Offset + delta.Y
+            )
+        end
+    end)
+end
+
+MakeDraggable(Main, Header)
+
+--==================================================
+-- FLOATING LOGO (draggable + click to restore)
+--==================================================
+local FloatingLogo = Create("ImageButton", {
+    Name = "SYSX_FloatingLogo",
+    AnchorPoint = Vector2.new(1, 0),
+    Position = UDim2.new(1, -20, 0, 20),
+    Size = UDim2.fromOffset(52, 52),
+    BackgroundColor3 = C.Card,
+    Image = CONFIG.Logo,
+    ScaleType = Enum.ScaleType.Fit,
+    Visible = false,
+    AutoButtonColor = false
+}, ScreenGui)
+Corner(FloatingLogo, 50)
+Stroke(FloatingLogo, 0.1, 1)
+
+local floatingDragging = false
+local floatingMoved = false
+local floatingStart
+local floatingPosition
+
+FloatingLogo.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1
+        or input.UserInputType == Enum.UserInputType.Touch then
+        floatingDragging = true
+        floatingMoved = false
+        floatingStart = input.Position
+        floatingPosition = FloatingLogo.Position
+
+        input.Changed:Connect(function()
+            if input.UserInputState == Enum.UserInputState.End then
+                floatingDragging = false
+                if not floatingMoved then
+                    FloatingLogo.Visible = false
+                    Main.Visible = true
+                    Main.BackgroundTransparency = 1
+                    Tween(Main, 0.22, { BackgroundTransparency = 0 })
+                end
+            end
+        end)
+    end
+end)
+
+UserInputService.InputChanged:Connect(function(input)
+    if not floatingDragging then return end
+    if input.UserInputType == Enum.UserInputType.MouseMovement
+        or input.UserInputType == Enum.UserInputType.Touch then
+        local delta = input.Position - floatingStart
+        if delta.Magnitude > 5 then
+            floatingMoved = true
+        end
+        FloatingLogo.Position = UDim2.new(
+            floatingPosition.X.Scale,
+            floatingPosition.X.Offset + delta.X,
+            floatingPosition.Y.Scale,
+            floatingPosition.Y.Offset + delta.Y
+        )
+    end
+end)
+
+--==================================================
+-- MINIMIZE AND CLOSE
+--==================================================
+MinimizeButton.MouseButton1Click:Connect(function()
+    Main.Visible = false
+    FloatingLogo.Visible = true
+end)
+
+CloseButton.MouseButton1Click:Connect(function()
+    ScreenGui:Destroy()
+end)
+
+--==================================================
+-- VISUAL LOOP
+--==================================================
+task.spawn(function()
+    while task.wait(2) do
+        if State.lightweight
+            or State.hideOtherGardens
+            or State.hideMutations
+            or State.hideParticles then
+            ScanVisuals()
+        end
+    end
+end)
+
+--==================================================
+-- LOADING SEQUENCE
+--==================================================
+local LoadingSteps = {
+    { Text = "Loading Lua environment...", Log = "[SYSX] Initializing Lua environment", Progress = 10 },
+    { Text = "Installing visual components...", Log = "[SYSX] Preparing visual components", Progress = 22 },
+    { Text = "Installing GUI...", Log = "[SYSX] Building user interface", Progress = 36 },
+    { Text = "Loading configuration...", Log = "[SYSX] Reading configuration", Progress = 49 },
+    { Text = "Installing data handler...", Log = "[SYSX] Preparing player data handler", Progress = 63 },
+    { Text = "Getting player data...", Log = "[SYSX] Reading player information", Progress = 77 },
+    { Text = "Synchronizing dashboard...", Log = "[SYSX] Synchronizing dashboard", Progress = 91 },
+    { Text = "SYSX HUB successfully loaded.", Log = "[SYSX] Initialization complete", Progress = 100 }
+}
+
+local function SetLoadingStep(step)
+    Tween(LoaderSubtitle, 0.12, { TextTransparency = 1 })
+    Tween(LoaderLog, 0.12, { TextTransparency = 1 })
+    task.wait(0.13)
+
+    LoaderSubtitle.Text = step.Text
+    LoaderLog.Text = step.Log
+    ProgressText.Text = tostring(step.Progress) .. "%"
+
+    Tween(LoaderSubtitle, 0.18, { TextTransparency = 0 })
+    Tween(LoaderLog, 0.18, { TextTransparency = 0 })
+    Tween(ProgressBar, 0.32, { Size = UDim2.new(step.Progress / 100, 0, 1, 0) })
+end
+
+task.spawn(function()
+    for _, step in ipairs(LoadingSteps) do
+        SetLoadingStep(step)
+        task.wait(0.42)
+    end
+    task.wait(0.35)
+
+    Main.Visible = true
+    Main.BackgroundTransparency = 1
+    MainScale.Scale = MainScale.Scale * 0.96
+
+    Tween(Main, 0.35, { BackgroundTransparency = 0 })
+    Tween(MainScale, 0.35, { Scale = MainScale.Scale / 0.96 })
+    Tween(Loader, 0.35, { BackgroundTransparency = 1 })
+
+    task.wait(0.4)
+    if Loader then Loader:Destroy() end
+
+    RenderPage("Info")
+end)
